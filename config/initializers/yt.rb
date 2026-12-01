@@ -1,7 +1,7 @@
 require "yt"
 
 class Yt::Models::Snippet
-  has_attribute :custom_url, default: ''
+  has_attribute :custom_url, default: ""
 end
 
 class Yt::Models::Channel
